@@ -115,5 +115,5 @@ grep -i "sno" high_confidence_wheat_ncrna.tbl | awk '{count[$3]++} END {for (chr
 grep -E "\b(U1|U2|U4|U5|U6|U6atac|U11|U12)\b" high_confidence_wheat_ncrna.tbl | awk '{count[$3]++} END {for (chr in count) print chr, count[chr]}'
 ```
 
-Maintainer
+Maintainer:
 Ruby Mijan
