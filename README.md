@@ -41,10 +41,10 @@ cmpress /home/firstname.lastname/infernal_envs/Rfam.cm
 #SBATCH --mail-user=firstname.lastname@ndsu.edu
 #SBATCH -A genolabswheatphg
 
-cd /directory/where/you/saved/your/infernal_envs/infernal-1.1.2
+cd /directory/where/you/saved/your/infernal_envs/infernal-1.1.2/bin
 source ~/.bashrc
 
-cmscan --cut_ga --rfam --nohmmonly \
+./cmscan --cut_ga --rfam --nohmmonly \
   --tblout /directory/where/you/saved/your/non_coding_regions/glenn_results.tbl \
   --cpu 20 /home/firstname.lastname/infernal_envs/Rfam.cm \
   /directory/where/you/saved/your/wheat_pm_v1.fasta \
